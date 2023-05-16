@@ -19,6 +19,8 @@
 ## Trail Map: Read
 * A map of a the a specific trail is visible on that trails specific page
 * Users should be able to zoom in and move the map around to see the surrounding area
-## Bonus Features
+## Future Features
 * User can like trails, those are then added to a ‘Liked Trails' list
 * Users can follow other users and view their profile and anything the other User has deemed public
+* Users will be able to post and caption images of their trail experiences on a community page
+  * Users will be able to like and comment on other users posts
