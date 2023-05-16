@@ -1,0 +1,8 @@
+![01-landing-page-logged-out](https://github.com/dorianinc/Phaunos/assets/33275910/d9c5fbba-c920-4c39-ba80-9c346bfedfab)
+![02-landing-page-logged-in](https://github.com/dorianinc/Phaunos/assets/33275910/32a70fe4-00b0-4802-8c52-b29503105d3d)
+![03-signup-signin-modal](https://github.com/dorianinc/Phaunos/assets/33275910/334374f4-bf10-45ec-9188-fc0973a26dab)
+![04-trail-details-top](https://github.com/dorianinc/Phaunos/assets/33275910/280e4040-0cc3-416c-9ae9-5e6a43f066e3)
+![05-trail-details-bottom](https://github.com/dorianinc/Phaunos/assets/33275910/7ded2b99-c672-416d-8a7e-9cc516d84860)
+![06-explorer-page](https://github.com/dorianinc/Phaunos/assets/33275910/2dea4a80-ebd4-48bd-8f3d-8d5b4a432d25)
+![07-user-page](https://github.com/dorianinc/Phaunos/assets/33275910/c851f23d-7f9a-43f3-9a08-b283f7bb5dc6)
+![08-community-page](https://github.com/dorianinc/Phaunos/assets/33275910/a4a5f42a-0918-4c2a-90ee-9dfeba404b7c)
