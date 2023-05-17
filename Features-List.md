@@ -12,8 +12,9 @@ Phaunos,  is a fitness and travel website used in outdoor recreational activitie
 * Logged in user can view their bookmarked list
 * Logged in users can edit and delete trails in their lists.
 ## 4. Reviews
-* Logged in Users can leave a brief description and upload multiple images on a trail they've visited
+* Logged in Users can leave a review on any trail they've visited
 * A review consists of a rating and a brief description of their experience
+ * Users will also be able to attach multiple images to a review
 * Logged in User can edit or delete a review
 # Bonus Features
 ## 5. Trails
