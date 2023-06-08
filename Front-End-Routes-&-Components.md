@@ -1,17 +1,28 @@
 * `/`
-   * homepage
+   * SplashPage
+     * Banner
+     * TrailItem
 
-* `/spots/new`
-   * NewSpotPage
+* `/login`
+   * LoginFormPage
 
-* `/spots/current`
-   * ManageSpotsPage
-     * DeleteSpotModal
+* `/signup`
+   * SignupFormPage
 
-* `/spots/:spotId`
-   * SpotPage
-     * CreateReviewModal
-     * DeleteReviewModal
+* `/profile`
+   * ProfilePage
+     * NewList
+     * ListItem
 
-* `/spots/:spotId/edit`
-   * EditSpotPage
+* `/trails/:trailId`
+   * TrailDetails
+     * BookmarkList
+     * BookmarkTab
+     * ReviewItem
+     * ReviewForm
+     * WeatherForecast
+
+* `/lists/:listId`
+   * ListDetails
+     * TrailItem
+     * Map
