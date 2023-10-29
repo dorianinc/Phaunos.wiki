@@ -19,7 +19,7 @@ Phaunos,  is a fitness and travel website used in outdoor recreational activitie
 # Bonus Features
 ## 5. Trails
 * All users can view details for any give trail
-* A map of a the a specific trail is visible on that trails specific page
+* A map of a specific trail is visible on that trails specific page
 * Users should be able to zoom in and move the map around to see the surrounding area
 * Logged in users will be able to like, bookmark or comment on a trail
 # Future Features
